@@ -1,7 +1,7 @@
 ---
-title: "About Northstar Digital"
+title: "À propos de Feuillage frétillant"
 description: "An independent Berlin studio of nine senior designers and engineers, building digital products for mid-sized European companies since 2014."
-eyebrow: "About"
+eyebrow: ""
 lead: "We are nine people in Berlin and Lisbon who design and build digital products for mid-sized European companies. Independent since 2014, deliberately small, and still run by the two people who started it."
 sections:
   - type: about
@@ -32,26 +32,4 @@ sections:
     title: "Four things we do not negotiate"
     tone: muted
 
-  - type: stats
-    eyebrow: "By the numbers"
-    title: "Eleven years, measured"
-
-  - type: team
-    eyebrow: "Team"
-    title: "The people you will actually work with"
-    lead: "Four leads plus five specialists in engineering, design and content. Everyone bills their own work."
-    tone: muted
-
-  - type: timeline
-    eyebrow: "History"
-    title: "How the studio got here"
-
-  - type: testimonials
-    eyebrow: "References"
-    title: "Clients are happy to speak to you directly"
-    lead: "Ask during the first call and we will put you in touch with two or three, including one project that was harder than expected."
-    tone: muted
-    limit: 3
-
-  - type: cta
 ---

@@ -4,7 +4,7 @@ description: "Feuillage frétillant is a Berlin product studio. We design and bu
 sections:
   - type: hero
     eyebrow: "Atelier de paysage"
-    title: "Digital work that survives contact with your customers"
+    title: "Création de jardins vivants & de paysages florissants"
     lead: "We design and build websites, platforms and brand systems for mid-sized companies. Nine senior specialists, no account managers, and a written scope before anyone writes code."
     image: images/hero.jpg
     imageAlt: "The Feuillage frétillant studio in Berlin during a working session"

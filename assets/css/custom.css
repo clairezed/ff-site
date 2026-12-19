@@ -1,0 +1,15 @@
+/* Custom CSS ========================================*/
+
+:root {
+  --pc-container: 76rem;
+  --pc-section-padding: 5rem;
+  --pc-font-display: "Your Font", Georgia, serif;
+}
+
+.brand__logo {
+  height: 6rem;
+}
+
+.site-header {
+  padding-block: var(--pc-space-2xs);
+}

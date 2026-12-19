@@ -8,15 +8,13 @@ cta: false
 
 ## Company
 
-Northstar Digital GmbH
-Chausseestraße 42
-10115 Berlin
-Germany
+Feuillage frétillant
+Dinan - Lanvallay
 
 ## Contact
 
-Email: hello@northstar.example
-Phone: +49 30 5550 1847
+Email: contact@feuillagefretillant.fr
+Phone: 0608133373 
 
 ## Registration
 
