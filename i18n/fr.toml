@@ -1,0 +1,92 @@
+# All user-facing strings in the theme. Copy this file to i18n/<lang>.toml in
+# your project to translate or reword anything.
+
+# --- Interface ------------------------------------------------------------
+skipToContent = "Aller au contenu"
+home = "Accueil"
+menu = "Menu"
+primaryNavigation = "Principale"
+mobileNavigation = "Site"
+switchToDark = "Passer en mode sombre"
+switchToLight = "Passer en mode clair"
+learnMore = "En savoir plus"
+startProject = "Démarrer un projet"
+links = "Liens"
+getInTouch = "Nous contacter"
+allRightsReserved = "Tous droits réservés."
+
+# --- Coordonnées ----------------------------------------------------------
+email = "E-mail"
+phone = "Téléphone"
+studio = "Zone d'intervention"
+openingHours = "Horaires"
+vatId = "N° de TVA"
+contactDetails = "Coordonnées"
+openInMaps = "Ouvrir dans les cartes"
+
+# --- Aides à la navigation ------------------------------------------------
+breadcrumb = "Fil d’Ariane"
+pagination = "Pagination"
+previousPage = "Page précédente"
+nextPage = "Page suivante"
+page = "Page"
+onThisPage = "Sur cette page"
+filterByCategory = "Filtrer par catégorie"
+allPosts = "Tous les articles"
+allTerms = "Toutes les catégories"
+nothingHere = "Rien n’a encore été publié ici."
+
+postCount = { one = "{{ . }} article", other = "{{ . }} articles" }
+readingTime = { one = "{{ . }} min de lecture", other = "{{ . }} min de lecture" }
+
+# --- Services -------------------------------------------------------------
+whatYouGet = "Ce que vous obtenez"
+howWeWork = "Notre façon de travailler"
+deliverables = "Livrables"
+engagement = "Modalités de collaboration"
+typicalTimeline = "Calendrier type"
+toolsWeUse = "Nos outils"
+otherServices = "Autres services"
+
+# --- Études de cas --------------------------------------------------------
+client = "Client"
+industry = "Secteur"
+discipline = "Discipline"
+year = "Année"
+duration = "Durée"
+challenge = "Le défi"
+solution = "Ce que nous avons fait"
+results = "Résultats"
+impact = "Impact"
+technologies = "Technologies"
+servicesUsed = "Services"
+clientWords = "Leurs mots"
+gallery = "Galerie"
+caseStudies = "Études de cas"
+relatedWork = "Réalisations similaires"
+relatedProjects = "Autres études de cas"
+
+# --- Journal --------------------------------------------------------------
+author = "Auteur"
+byAuthor = "par"
+tags = "Mots-clés"
+relatedArticles = "À lire aussi"
+
+# --- Formulaire de contact ------------------------------------------------
+demoFormTitle = "Ce formulaire n’est pas encore connecté."
+demoFormText = "Renseignez params.contactForm.action avec un point d’accès Formspree, Netlify Forms ou personnalisé pour l’activer. En attendant, écrivez à"
+leaveEmpty = "Laissez ce champ vide"
+formName = "Nom"
+formEmail = "E-mail"
+formCompany = "Entreprise"
+formBudget = "Fourchette de budget"
+formChoose = "Choisir une option"
+formMessage = "Sur quoi travaillez-vous ?"
+formMessageHint = "Quelques phrases sur le problème, le calendrier et les personnes concernées suffisent."
+formConsent = "J’accepte que mes informations soient conservées afin que l’équipe puisse répondre à cette demande."
+formSubmit = "Envoyer la demande"
+
+# --- 404 ------------------------------------------------------------------
+notFoundTitle = "Cette page n’est plus ici"
+notFoundText = "Le lien est rompu ou la page a été renommée. Voici les endroits que l’on cherche le plus souvent."
+backHome = "Retour à l’accueil"

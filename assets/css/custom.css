@@ -4,6 +4,12 @@
   --pc-container: 76rem;
   --pc-section-padding: 5rem;
   --pc-font-display: "Your Font", Georgia, serif;
+  --pc-bg-inverse: #b94122;
+  --pc-text-inverse-muted: #d9dbc3;
+}
+
+html {
+  scroll-padding-top: 10rem;
 }
 
 .brand__logo {

@@ -1,15 +1,15 @@
 ---
-title: "UI/UX Design"
+title: "Accompagnement et animations"
 weight: 30
-icon: "frame"
+icon: ""
 description: "Interface design and design systems for products with real constraints: dense data, regulated content, and users who did not choose your software."
 eyebrow: "Service"
 lead: "Interface design for products with real constraints. Dense data, regulated copy, and users who did not choose your software and cannot switch."
-summary: "Interface design and design systems for dense, regulated products with demanding users."
+summary: "Que vous souhaitiez mettre la main à la patte, être accompagné au jardin ou apprendre des gestes techniques collectivement, vous pouvez compter sur nous !"
 highlights:
-  - "Prototype the three journeys that carry the business case"
-  - "Component library your engineers can implement"
-  - "Tested with keyboard and screen reader"
+  - "Visite conseil"
+  - "Coaching et jardinage à 4 mains"
+  - "Initiation au jardinage naturel, à la greffe, à la taille..."
 engagement: "Standalone design engagement, or design embedded in a delivery team."
 timeline: "4 to 8 weeks for a design system plus key journeys."
 stack:

@@ -1,15 +1,15 @@
 ---
-title: "Software Development"
+title: "Aménagement & entretien"
 weight: 20
-icon: "server"
+icon: 
 description: "Internal tools, customer portals and integrations, built to be owned by your team and boring enough to run for a decade."
 eyebrow: "Service"
 lead: "Customer portals, internal tools and the integrations that hold them together, built with technology your team can still hire for in five years."
-summary: "Customer portals, internal tools and integrations built on boring, well-supported technology."
+summary: "Nous créons votre jardin, durable, plein de vie et à votre image. Puis nous l'entretenons et en prenons soin tout au long de son évolution."
 highlights:
-  - "Typed end to end, tests where they earn their keep"
-  - "Runs on your infrastructure, not ours"
-  - "Written architecture decisions"
+  - "Plantation de massifs et aménagement comestibles"
+  - "Irrigation et mares"
+  - "Entretien et taille douce"
 engagement: "Fixed-price phases with a named technical lead, or an embedded team alongside your engineers."
 timeline: "10 to 20 weeks for a first production release."
 stack:

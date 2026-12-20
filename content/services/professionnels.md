@@ -1,15 +1,15 @@
 ---
-title: "Consulting"
+title: "Pour les entreprises et co-propriétés"
 weight: 60
-icon: "bulb"
+icon: ""
 description: "Technical due diligence, architecture review and fractional leadership for teams that need senior judgement without another permanent hire."
 eyebrow: "Service"
 lead: "Senior judgement by the day. Technical due diligence, architecture review, hiring support and fractional leadership while you recruit."
-summary: "Technical due diligence, architecture review and fractional leadership, by the day."
+summary: "Nous aménageons et prenons soin de vos espaces, avec un goût particulier pour embarquer vos équipes et usagers dans des démarches collectives."
 highlights:
-  - "Written findings, ranked by risk"
-  - "No recommendation that requires hiring us"
-  - "Available within two weeks"
+  - "Entretien écologique des espaces verts"
+  - "Amélioration empreinte carbone et cohésion d'entreprise"
+  - "Design régénératif"
 engagement: "Day rate or a fixed-scope review. Typically two to ten days of work."
 timeline: "1 to 3 weeks for a review; monthly for fractional leadership."
 stack:

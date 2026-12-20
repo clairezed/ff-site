@@ -1,20 +1,16 @@
-- title: Discovery
+- title: Etat des lieux et diagnostic
   text: >-
-    Two weeks of interviews, analytics review and a technical audit. You leave
-    with a written problem statement and a prioritised scope.
-  duration: 1–2 weeks
-- title: Design
+    Climat et sol, gestion de l'eau, faune et flore, matériaux, usages, envies et besoins... Nous prenons le temps d'un état des lieux multi-critère pour vous en faire gagner sur le long terme.
+  duration: 
+- title: Esquisse et conception
   text: >-
-    Wireframes, then a component-level design system. We prototype the three
-    journeys that carry the business case before anything is built.
-  duration: 2–4 weeks
-- title: Build
+    Selon les besoins, nous proposons une esquisse rapide ou un dossier complet allant de l'analyse au budget, en passant par le plan de masse et la palette végétale.
+  duration: 
+- title: Aménagement
   text: >-
-    Two-week increments on a staging URL you can use from day one. Accessibility
-    and performance budgets are checked in CI, not at the end.
-  duration: 6–14 weeks
-- title: Launch and iterate
+    Nous aménageons, seuls ou accompagnés, en plusieurs phases si nécessaires afin de garantir la meilleure implantation des différents végétaux.
+  duration: 
+- title: Suivi et soin
   text: >-
-    Migration, monitoring and a four-week hardening window. Then a quarterly
-    review of what the data says to change next.
-  duration: Ongoing
+    Nous accompagnons la croissance de votre espace sur le long terme.
+  duration: 

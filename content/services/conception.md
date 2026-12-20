@@ -1,15 +1,15 @@
 ---
-title: "Web Development"
+title: "Esquisse & conception"
 weight: 10
-icon: "code"
-description: "Fast, accessible, maintainable websites built on static site generators or your existing CMS, with performance budgets enforced in CI."
+icon: 
+description: "Description De l'esquisse rapide au dossier complet, nous analysons l'existant avant de proposer les plans et palettes les plus adaptés à un projet vivant pour longtemps."
 eyebrow: "Service"
-lead: "Marketing sites and content platforms that load in under a second on a mid-range phone and that your team can edit without calling us."
-summary: "Marketing sites and content platforms that load fast, rank well and stay editable by your own team."
+lead: "Lead De l'esquisse rapide au dossier complet, nous analysons l'existant avant de proposer les plans et palettes les plus adaptés à un projet vivant pour longtemps."
+summary: "De l'esquisse rapide au dossier complet, nous analysons l'existant avant de proposer les plans et palettes les plus adaptés à un projet vivant pour longtemps."
 highlights:
-  - "Core Web Vitals budgets enforced in CI"
-  - "WCAG 2.2 AA as a contract term"
-  - "Editor training and written handover"
+  - "Diagnostic du terrain"
+  - "Plans et esquisses"
+  - "Palettes végétales et de matériaux"
 engagement: "Fixed-price project after a discovery sprint, or a retained allocation for continuous work."
 timeline: "6 to 12 weeks for a typical corporate site of 20 to 60 pages."
 stack:

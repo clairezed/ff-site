@@ -1,15 +1,15 @@
 ---
-title: "Branding"
+title: "Pour les collectivités et associations"
 weight: 50
-icon: "spark"
+icon: ""
 description: "Identity systems for companies that need to look credible to enterprise buyers, delivered as working assets rather than a PDF."
 eyebrow: "Service"
 lead: "Identity work for companies whose customers are other companies. Restrained, durable, and delivered as assets your team can actually use."
-summary: "Identity systems built for B2B credibility and delivered as working, documented assets."
+summary: "Nous vous accompagnons vers une gestion plus écologique de vos espaces et proposons des démarches inclusives pour embarquer vos populations dans vos projets paysagers."
 highlights:
-  - "Verbal and visual identity together"
-  - "Delivered as production-ready assets"
-  - "Guidelines short enough to be followed"
+  - "Plan de gestion"
+  - "Conception et plantation participative"
+  - "Animation nature auprès du grand public"
 engagement: "Fixed-price project, usually alongside a website or product engagement."
 timeline: "5 to 9 weeks."
 stack:

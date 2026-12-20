@@ -1,92 +1,38 @@
 ---
 title: "Feuillage frétillant"
-description: "Feuillage frétillant is a Berlin product studio. We design and build websites, platforms and brand systems for companies that need to move quickly without lowering the bar."
+description: "Un jardin vivant, des paysages florissants, en faisant alliance avec le fonctionnement naturel des écosystèmes."
 sections:
   - type: hero
     eyebrow: "Atelier de paysage"
     title: "Création de jardins vivants & de paysages florissants"
-    lead: "We design and build websites, platforms and brand systems for mid-sized companies. Nine senior specialists, no account managers, and a written scope before anyone writes code."
-    image: images/hero.jpg
+    lead: "Feuillage frétillant vous accompagne dans la conception, l'aménagement et l'entretien de vos jardins et paysages pour en révéler la richesse et les faire durer dans le temps."
+    image: images/2024-jardin-lanvallay.jpg
     imageAlt: "The Feuillage frétillant studio in Berlin during a working session"
     primary:
       label: "Nous contacter"
-      url: /contact/
-    secondary:
-      label: "See our work"
-      url: /work/
-    note: "Currently taking on **two projects for Q2 2026**."
-    facts:
-      - value: "11 yrs"
-        label: "In business"
-      - value: "64"
-        label: "Projects delivered"
-      - value: "92%"
-        label: "Clients return"
-
-  - type: logos
-    title: "Trusted by operators in energy, health, logistics and manufacturing"
+      url: /#contact
 
   - type: services
     eyebrow: "Services"
-    title: "Six disciplines, one delivery team"
-    lead: "Most engagements combine two or three of these. You get one team and one lead rather than a handover between departments."
+    title: "Différentes facettes, une même exigence"
+    lead: "Nos services sont tous guidés par la volonté de rendre plus robuste votre environnement."
     tone: muted
-    link:
-      label: "All services in detail"
-      url: /services/
-
-  - type: work
-    eyebrow: "Selected work"
-    title: "Case studies with numbers in them"
-    lead: "Every project below includes what changed, measured before and after launch."
-    limit: 3
-    feature: true
-    link:
-      label: "Browse all case studies"
-      url: /work/
 
   - type: about
-    eyebrow: "The studio"
-    title: "A small team that stays on the project"
-    lead: "Feuillage frétillant has been independent since 2014. We deliberately stay small so the people you meet in the first call are the ones writing the code."
-    tone: muted
+    eyebrow: "À propos"
+    title: "Proximité, minutie et connaissance du vivant"
+    lead: |
+      Feuillage frétillant est un atelier de paysage artisanal qui imagine, aménage et prend soin des jardins et paysages à Dinan et alentours, afin de les régénérer et les rendre plus vivants, sur le long terme.
+
+      Derrière Feuillage frétillant, il y a Claire. Un mélange d'expériences pratiques (micro-pépinière et jardin-forêt associatif) et de compétences théoriques (BTS Aménagements Paysagers en éco-jardinage et innombrables formations) couplé à une envie farouche d'introduire les bienfaits de l'agro-écologie dans les jardins : tels sont mes outils pour prendre soin de vos terrains.
     image: images/about-studio.jpg
     imageAlt: "Two designers reviewing interface work on a large monitor"
-    points:
-      - title: "One team from discovery to launch"
-        text: "No handover to a delivery unit halfway through. The lead who scoped the work signs off the release."
-      - title: "Fixed scope, visible progress"
-        text: "Two-week increments on a staging URL, so you always know what exists rather than what is planned."
-      - title: "Performance and accessibility as requirements"
-        text: "Core Web Vitals and WCAG 2.2 AA are written into the contract and enforced in continuous integration."
-    link:
-      label: "More about how we work"
-      url: /about/
-
-  - type: stats
 
   - type: process
-    eyebrow: "Process"
-    title: "How a project actually runs"
-    lead: "Four phases, each ending with something you can review. Nothing is invoiced against a milestone you cannot see."
+    eyebrow: "Notre approche"
+    title: "Comment nous travaillons avec vous"
+    lead: "Les différentes phases, du premier contact à un jardin frétillant."
     tone: muted
-
-  - type: testimonials
-    eyebrow: "Clients"
-    title: "What people say once the invoices are settled"
-    limit: 3
-
-  - type: pricing
-    eyebrow: "Engagement"
-    title: "Three ways to work with us"
-    lead: "Ranges are indicative and exist to disqualify poor fits early. After a discovery sprint you get a fixed price."
-    tone: muted
-    note: "All figures exclude VAT. Public sector and non-profit rates on request."
-
-  - type: faq
-    eyebrow: "Questions"
-    title: "Before you get in touch"
-    group: general
 
   - type: cta
 ---

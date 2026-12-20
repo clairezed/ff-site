@@ -1,22 +1,21 @@
 ---
-title: "Digital Strategy"
+title: "Pour les particuliers"
 weight: 40
-icon: "compass"
-description: "Short, evidence-led strategy engagements that end with a prioritised plan and a business case, not a slide deck."
+icon: ""
+description: "Vous souhaitez un balcon, une terrasse ou un jardin qui vous ravisse tout au long de l'année et fasse de votre extérieur un havre rafraichissant ?"
 eyebrow: "Service"
 lead: "Two to four weeks to work out what to build, in what order, and what it is worth. The output is a plan your board can approve."
-summary: "Evidence-led planning that ends with a prioritised roadmap and a defensible business case."
+summary: "Vous souhaitez un balcon, une terrasse ou un jardin qui vous ravisse tout au long de l'année et fasse de votre extérieur un havre rafraichissant ?"
 highlights:
-  - "Analytics, interviews and a technical audit"
-  - "Prioritised roadmap with effort ranges"
-  - "Written business case you can present"
+  - "Analyse paysagère et plan de masse"
+  - "Aménagements naturels et durables"
+  - "Visite diagnostic et accompagnement au jardinage"
 engagement: "Fixed fee, two to four weeks, with a named strategist and a technical reviewer."
 timeline: "2 to 4 weeks."
 stack:
-  - Analytics review
-  - Stakeholder interviews
-  - Technical audit
-  - Opportunity sizing
+  - Analyse paysagère et plan de masse
+  - Aménagements naturels et durables
+  - Visite diagnostic accompagnement au jardinage
 benefits:
   - title: "Decisions, not options"
     text: "We recommend one path and explain the trade-offs of the ones we discarded. An unranked list of possibilities is not a strategy."
